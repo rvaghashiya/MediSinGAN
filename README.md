@@ -391,7 +391,12 @@ This project was co-developed with the invaluable contribution of the following 
 
 Their expertise and collaboration were instrumental in the success of MediSinGAN.
 
-Special thanks to:
+We thank the [Eastern European Machine Learning (EEML) Summer School 2020](https://www.eeml.eu/previous-editions/eeml2020) organizing team for creating this collaborative learning opportunity.
+
+Special thanks to our advisors and mentors Viorica Patraucean and Jonas Adler for their expert guidance and support throughout the project.
+
+
+Additional thanks to:  
 
 - **Original SinGAN Paper**: [Shaham et al., "SinGAN: Learning a Generative Model from a Single Natural Image"](https://arxiv.org/abs/1905.01164)
 - **JAX Team**: For the high-performance computing framework
